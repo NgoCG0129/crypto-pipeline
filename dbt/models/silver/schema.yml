@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: silver_klines
+    columns:
+      - name: symbol
+        data_tests: [not_null]
+      - name: open_time
+        data_tests: [not_null]
+      - name: close_price
+        data_tests: [not_null]

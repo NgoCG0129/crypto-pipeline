@@ -1,0 +1,13 @@
+crypto:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      private_key_path: /opt/airflow/secrets/rsa_key.p8
+      role: CRYPTO_ENGINEER
+      warehouse: CRYPTO_WH
+      database: CRYPTO
+      schema: SILVER
+      threads: 4

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.p8
+.user.yml
+data/
+logs/
+dbt/target/
+dbt/logs/

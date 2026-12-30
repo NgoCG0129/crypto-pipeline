@@ -1,0 +1,11 @@
+name: crypto
+version: "1.0"
+profile: crypto
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  crypto:
+    gold:
+      +materialized: table
+      +schema: GOLD
